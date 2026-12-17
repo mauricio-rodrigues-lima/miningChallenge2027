@@ -1,4 +1,4 @@
-# Copy, Fork, Evolve: Genealogy of Agent Skills Without a Registry
+# Observed Branching of Shared Agent Skill Files
 
 Open [the executed Python notebook](Paper1-replication.ipynb) alongside its scripts and manifests. Install Python 3.12, then run `python -m pip install -r requirements.txt`. Use a local Jupyter Python kernel. With the default switches the notebook reads the recorded summaries, checks the reported values, and renders the figures.
 
