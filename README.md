@@ -1,6 +1,6 @@
 # Structure, Reuse, and Observable Maintenance of Agent Skills
 
-Open [the executed notebook](Structure%2C%20Reuse%2C%20and%20Observable%20Maintenance%20of%20Agent%20Skills/Paper3-replication.ipynb) with Python 3.12 and a Jupyter kernel. Install the dependencies listed in [requirements.txt](Structure%2C%20Reuse%2C%20and%20Observable%20Maintenance%20of%20Agent%20Skills/requirements.txt) from the [paper folder](Structure%2C%20Reuse%2C%20and%20Observable%20Maintenance%20of%20Agent%20Skills/). The default run verifies and displays the archived historical summaries and recalculates the paired-session statistics from the archived records.
+Open [the executed notebook](Notebooks/Structure%2C%20Reuse%2C%20and%20Observable%20Maintenance%20of%20Agent%20Skills/Paper3-replication.ipynb) with Python 3.12 and a Jupyter kernel. Install the dependencies listed in [requirements.txt](Notebooks/Structure%2C%20Reuse%2C%20and%20Observable%20Maintenance%20of%20Agent%20Skills/requirements.txt) from the [paper folder](Notebooks/Structure%2C%20Reuse%2C%20and%20Observable%20Maintenance%20of%20Agent%20Skills/). The default run verifies and displays the archived historical summaries and recalculates the paired-session statistics from the archived records.
 
 ## Replay
 
