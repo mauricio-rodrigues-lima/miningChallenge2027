@@ -1,0 +1,741 @@
+{
+  "summary": {
+    "reviewed": 120,
+    "agreed": 113,
+    "disagreements": 7,
+    "kappa": 0.9286684782608695,
+    "categories": {
+      "synchronization": 3,
+      "correction": 6,
+      "cosmetic": 13,
+      "environment": 22,
+      "expansion": 38,
+      "clarification": 8,
+      "unknown": 14,
+      "mixed": 16
+    },
+    "canonical": 38
+  },
+  "labels": [
+    {
+      "id": "R001",
+      "reviewer_a": "synchronization",
+      "reviewer_b": "synchronization",
+      "final": "synchronization"
+    },
+    {
+      "id": "R002",
+      "reviewer_a": "correction",
+      "reviewer_b": "correction",
+      "final": "correction"
+    },
+    {
+      "id": "R003",
+      "reviewer_a": "cosmetic",
+      "reviewer_b": "cosmetic",
+      "final": "cosmetic"
+    },
+    {
+      "id": "R004",
+      "reviewer_a": "environment",
+      "reviewer_b": "environment",
+      "final": "environment"
+    },
+    {
+      "id": "R005",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R006",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R007",
+      "reviewer_a": "environment",
+      "reviewer_b": "environment",
+      "final": "environment"
+    },
+    {
+      "id": "R008",
+      "reviewer_a": "clarification",
+      "reviewer_b": "clarification",
+      "final": "clarification"
+    },
+    {
+      "id": "R009",
+      "reviewer_a": "unknown",
+      "reviewer_b": "unknown",
+      "final": "unknown"
+    },
+    {
+      "id": "R010",
+      "reviewer_a": "unknown",
+      "reviewer_b": "unknown",
+      "final": "unknown"
+    },
+    {
+      "id": "R011",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R012",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R013",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R014",
+      "reviewer_a": "clarification",
+      "reviewer_b": "clarification",
+      "final": "clarification"
+    },
+    {
+      "id": "R015",
+      "reviewer_a": "environment",
+      "reviewer_b": "environment",
+      "final": "environment"
+    },
+    {
+      "id": "R016",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R017",
+      "reviewer_a": "environment",
+      "reviewer_b": "environment",
+      "final": "environment"
+    },
+    {
+      "id": "R018",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R019",
+      "reviewer_a": "environment",
+      "reviewer_b": "environment",
+      "final": "environment"
+    },
+    {
+      "id": "R020",
+      "reviewer_a": "cosmetic",
+      "reviewer_b": "cosmetic",
+      "final": "cosmetic"
+    },
+    {
+      "id": "R021",
+      "reviewer_a": "mixed",
+      "reviewer_b": "clarification",
+      "final": "mixed"
+    },
+    {
+      "id": "R022",
+      "reviewer_a": "cosmetic",
+      "reviewer_b": "cosmetic",
+      "final": "cosmetic"
+    },
+    {
+      "id": "R023",
+      "reviewer_a": "mixed",
+      "reviewer_b": "mixed",
+      "final": "mixed"
+    },
+    {
+      "id": "R024",
+      "reviewer_a": "correction",
+      "reviewer_b": "correction",
+      "final": "correction"
+    },
+    {
+      "id": "R025",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R026",
+      "reviewer_a": "environment",
+      "reviewer_b": "environment",
+      "final": "environment"
+    },
+    {
+      "id": "R027",
+      "reviewer_a": "environment",
+      "reviewer_b": "environment",
+      "final": "environment"
+    },
+    {
+      "id": "R028",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R029",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R030",
+      "reviewer_a": "clarification",
+      "reviewer_b": "clarification",
+      "final": "clarification"
+    },
+    {
+      "id": "R031",
+      "reviewer_a": "unknown",
+      "reviewer_b": "unknown",
+      "final": "unknown"
+    },
+    {
+      "id": "R032",
+      "reviewer_a": "unknown",
+      "reviewer_b": "unknown",
+      "final": "unknown"
+    },
+    {
+      "id": "R033",
+      "reviewer_a": "environment",
+      "reviewer_b": "environment",
+      "final": "environment"
+    },
+    {
+      "id": "R034",
+      "reviewer_a": "correction",
+      "reviewer_b": "correction",
+      "final": "correction"
+    },
+    {
+      "id": "R035",
+      "reviewer_a": "unknown",
+      "reviewer_b": "unknown",
+      "final": "unknown"
+    },
+    {
+      "id": "R036",
+      "reviewer_a": "expansion",
+      "reviewer_b": "environment",
+      "final": "environment"
+    },
+    {
+      "id": "R037",
+      "reviewer_a": "unknown",
+      "reviewer_b": "unknown",
+      "final": "unknown"
+    },
+    {
+      "id": "R038",
+      "reviewer_a": "mixed",
+      "reviewer_b": "mixed",
+      "final": "mixed"
+    },
+    {
+      "id": "R039",
+      "reviewer_a": "cosmetic",
+      "reviewer_b": "cosmetic",
+      "final": "cosmetic"
+    },
+    {
+      "id": "R040",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R041",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R042",
+      "reviewer_a": "unknown",
+      "reviewer_b": "unknown",
+      "final": "unknown"
+    },
+    {
+      "id": "R043",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R044",
+      "reviewer_a": "clarification",
+      "reviewer_b": "clarification",
+      "final": "clarification"
+    },
+    {
+      "id": "R045",
+      "reviewer_a": "unknown",
+      "reviewer_b": "unknown",
+      "final": "unknown"
+    },
+    {
+      "id": "R046",
+      "reviewer_a": "expansion",
+      "reviewer_b": "unknown",
+      "final": "expansion"
+    },
+    {
+      "id": "R047",
+      "reviewer_a": "unknown",
+      "reviewer_b": "correction",
+      "final": "unknown"
+    },
+    {
+      "id": "R048",
+      "reviewer_a": "environment",
+      "reviewer_b": "environment",
+      "final": "environment"
+    },
+    {
+      "id": "R049",
+      "reviewer_a": "cosmetic",
+      "reviewer_b": "cosmetic",
+      "final": "cosmetic"
+    },
+    {
+      "id": "R050",
+      "reviewer_a": "environment",
+      "reviewer_b": "environment",
+      "final": "environment"
+    },
+    {
+      "id": "R051",
+      "reviewer_a": "synchronization",
+      "reviewer_b": "synchronization",
+      "final": "synchronization"
+    },
+    {
+      "id": "R052",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R053",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R054",
+      "reviewer_a": "unknown",
+      "reviewer_b": "unknown",
+      "final": "unknown"
+    },
+    {
+      "id": "R055",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R056",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R057",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R058",
+      "reviewer_a": "correction",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R059",
+      "reviewer_a": "environment",
+      "reviewer_b": "environment",
+      "final": "environment"
+    },
+    {
+      "id": "R060",
+      "reviewer_a": "unknown",
+      "reviewer_b": "unknown",
+      "final": "unknown"
+    },
+    {
+      "id": "R061",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R062",
+      "reviewer_a": "mixed",
+      "reviewer_b": "mixed",
+      "final": "mixed"
+    },
+    {
+      "id": "R063",
+      "reviewer_a": "mixed",
+      "reviewer_b": "mixed",
+      "final": "mixed"
+    },
+    {
+      "id": "R064",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R065",
+      "reviewer_a": "environment",
+      "reviewer_b": "environment",
+      "final": "environment"
+    },
+    {
+      "id": "R066",
+      "reviewer_a": "environment",
+      "reviewer_b": "environment",
+      "final": "environment"
+    },
+    {
+      "id": "R067",
+      "reviewer_a": "environment",
+      "reviewer_b": "environment",
+      "final": "environment"
+    },
+    {
+      "id": "R068",
+      "reviewer_a": "clarification",
+      "reviewer_b": "correction",
+      "final": "clarification"
+    },
+    {
+      "id": "R069",
+      "reviewer_a": "unknown",
+      "reviewer_b": "unknown",
+      "final": "unknown"
+    },
+    {
+      "id": "R070",
+      "reviewer_a": "environment",
+      "reviewer_b": "environment",
+      "final": "environment"
+    },
+    {
+      "id": "R071",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R072",
+      "reviewer_a": "clarification",
+      "reviewer_b": "clarification",
+      "final": "clarification"
+    },
+    {
+      "id": "R073",
+      "reviewer_a": "environment",
+      "reviewer_b": "environment",
+      "final": "environment"
+    },
+    {
+      "id": "R074",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R075",
+      "reviewer_a": "mixed",
+      "reviewer_b": "mixed",
+      "final": "mixed"
+    },
+    {
+      "id": "R076",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R077",
+      "reviewer_a": "cosmetic",
+      "reviewer_b": "cosmetic",
+      "final": "cosmetic"
+    },
+    {
+      "id": "R078",
+      "reviewer_a": "mixed",
+      "reviewer_b": "mixed",
+      "final": "mixed"
+    },
+    {
+      "id": "R079",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R080",
+      "reviewer_a": "cosmetic",
+      "reviewer_b": "cosmetic",
+      "final": "cosmetic"
+    },
+    {
+      "id": "R081",
+      "reviewer_a": "clarification",
+      "reviewer_b": "clarification",
+      "final": "clarification"
+    },
+    {
+      "id": "R082",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R083",
+      "reviewer_a": "mixed",
+      "reviewer_b": "expansion",
+      "final": "mixed"
+    },
+    {
+      "id": "R084",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R085",
+      "reviewer_a": "cosmetic",
+      "reviewer_b": "cosmetic",
+      "final": "cosmetic"
+    },
+    {
+      "id": "R086",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R087",
+      "reviewer_a": "clarification",
+      "reviewer_b": "clarification",
+      "final": "clarification"
+    },
+    {
+      "id": "R088",
+      "reviewer_a": "mixed",
+      "reviewer_b": "mixed",
+      "final": "mixed"
+    },
+    {
+      "id": "R089",
+      "reviewer_a": "environment",
+      "reviewer_b": "environment",
+      "final": "environment"
+    },
+    {
+      "id": "R090",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R091",
+      "reviewer_a": "synchronization",
+      "reviewer_b": "synchronization",
+      "final": "synchronization"
+    },
+    {
+      "id": "R092",
+      "reviewer_a": "environment",
+      "reviewer_b": "environment",
+      "final": "environment"
+    },
+    {
+      "id": "R093",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R094",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R095",
+      "reviewer_a": "cosmetic",
+      "reviewer_b": "cosmetic",
+      "final": "cosmetic"
+    },
+    {
+      "id": "R096",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R097",
+      "reviewer_a": "cosmetic",
+      "reviewer_b": "cosmetic",
+      "final": "cosmetic"
+    },
+    {
+      "id": "R098",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R099",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R100",
+      "reviewer_a": "mixed",
+      "reviewer_b": "mixed",
+      "final": "mixed"
+    },
+    {
+      "id": "R101",
+      "reviewer_a": "correction",
+      "reviewer_b": "correction",
+      "final": "correction"
+    },
+    {
+      "id": "R102",
+      "reviewer_a": "correction",
+      "reviewer_b": "correction",
+      "final": "correction"
+    },
+    {
+      "id": "R103",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R104",
+      "reviewer_a": "cosmetic",
+      "reviewer_b": "cosmetic",
+      "final": "cosmetic"
+    },
+    {
+      "id": "R105",
+      "reviewer_a": "mixed",
+      "reviewer_b": "mixed",
+      "final": "mixed"
+    },
+    {
+      "id": "R106",
+      "reviewer_a": "mixed",
+      "reviewer_b": "mixed",
+      "final": "mixed"
+    },
+    {
+      "id": "R107",
+      "reviewer_a": "environment",
+      "reviewer_b": "environment",
+      "final": "environment"
+    },
+    {
+      "id": "R108",
+      "reviewer_a": "mixed",
+      "reviewer_b": "mixed",
+      "final": "mixed"
+    },
+    {
+      "id": "R109",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R110",
+      "reviewer_a": "mixed",
+      "reviewer_b": "mixed",
+      "final": "mixed"
+    },
+    {
+      "id": "R111",
+      "reviewer_a": "cosmetic",
+      "reviewer_b": "cosmetic",
+      "final": "cosmetic"
+    },
+    {
+      "id": "R112",
+      "reviewer_a": "unknown",
+      "reviewer_b": "unknown",
+      "final": "unknown"
+    },
+    {
+      "id": "R113",
+      "reviewer_a": "unknown",
+      "reviewer_b": "unknown",
+      "final": "unknown"
+    },
+    {
+      "id": "R114",
+      "reviewer_a": "environment",
+      "reviewer_b": "environment",
+      "final": "environment"
+    },
+    {
+      "id": "R115",
+      "reviewer_a": "expansion",
+      "reviewer_b": "expansion",
+      "final": "expansion"
+    },
+    {
+      "id": "R116",
+      "reviewer_a": "environment",
+      "reviewer_b": "environment",
+      "final": "environment"
+    },
+    {
+      "id": "R117",
+      "reviewer_a": "mixed",
+      "reviewer_b": "mixed",
+      "final": "mixed"
+    },
+    {
+      "id": "R118",
+      "reviewer_a": "mixed",
+      "reviewer_b": "mixed",
+      "final": "mixed"
+    },
+    {
+      "id": "R119",
+      "reviewer_a": "correction",
+      "reviewer_b": "correction",
+      "final": "correction"
+    },
+    {
+      "id": "R120",
+      "reviewer_a": "cosmetic",
+      "reviewer_b": "cosmetic",
+      "final": "cosmetic"
+    }
+  ]
+}

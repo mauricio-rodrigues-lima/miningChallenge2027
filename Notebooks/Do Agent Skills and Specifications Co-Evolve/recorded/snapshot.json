@@ -1,0 +1,550 @@
+{
+  "software": {
+    "Python": "3.12.10",
+    "duckdb": "2.0.1",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0",
+    "pandas": "3.1.1"
+  },
+  "O1": {
+    "git_rows": 282200,
+    "git_repositories": 282191,
+    "spec_files": 470795,
+    "spec_repositories": 73030,
+    "normalized_overlap": 12883,
+    "exact_overlap": 12881,
+    "joined_inventory_rows": 12884,
+    "kiro_repositories": 12910,
+    "kiro_shared": 745,
+    "shared_tool_profile": [
+      {
+        "tool": "adhoc_other",
+        "repositories": 3222,
+        "files": 16738
+      },
+      {
+        "tool": "openspec",
+        "repositories": 2914,
+        "files": 145084
+      },
+      {
+        "tool": "speckit",
+        "repositories": 2244,
+        "files": 22157
+      },
+      {
+        "tool": "docs_embedded",
+        "repositories": 1763,
+        "files": 5764
+      },
+      {
+        "tool": "root_bare",
+        "repositories": 1609,
+        "files": 1624
+      },
+      {
+        "tool": "specs_generic",
+        "repositories": 1221,
+        "files": 18982
+      },
+      {
+        "tool": "claude_code",
+        "repositories": 479,
+        "files": 785
+      },
+      {
+        "tool": "conductor",
+        "repositories": 219,
+        "files": 2196
+      },
+      {
+        "tool": "trae",
+        "repositories": 122,
+        "files": 867
+      },
+      {
+        "tool": "dot_specs",
+        "repositories": 90,
+        "files": 833
+      },
+      {
+        "tool": "codex",
+        "repositories": 54,
+        "files": 98
+      },
+      {
+        "tool": "moai",
+        "repositories": 49,
+        "files": 962
+      },
+      {
+        "tool": "opencode",
+        "repositories": 49,
+        "files": 1920
+      },
+      {
+        "tool": "gsd",
+        "repositories": 42,
+        "files": 52
+      },
+      {
+        "tool": "cursor",
+        "repositories": 39,
+        "files": 54
+      },
+      {
+        "tool": "agent_os",
+        "repositories": 35,
+        "files": 280
+      },
+      {
+        "tool": "kitty_specs",
+        "repositories": 21,
+        "files": 629
+      },
+      {
+        "tool": "zenflow",
+        "repositories": 9,
+        "files": 34
+      },
+      {
+        "tool": "specweave",
+        "repositories": 2,
+        "files": 7
+      },
+      {
+        "tool": "kilocode",
+        "repositories": 1,
+        "files": 1
+      }
+    ]
+  },
+  "O2": {
+    "spec_count": {
+      "rank": {
+        "n": 12883,
+        "rho": 0.08718744247304991,
+        "p_rho": 3.6191518566841676e-23,
+        "tau": 0.06503180179371704,
+        "p_tau": 6.888177596474358e-23
+      },
+      "model": {
+        "n": 12883,
+        "beta": 0.07482230916373102,
+        "p": 0.008055796763565812,
+        "ci": [
+          0.01947725132606399,
+          0.13016736700139805
+        ],
+        "controls": [
+          "log_stars"
+        ]
+      }
+    },
+    "structure": {
+      "rank": {
+        "n": 12875,
+        "rho": -0.02462654826702096,
+        "p_rho": 0.005198340913015595,
+        "tau": -0.018021391959600456,
+        "p_tau": 0.0045768410747642485
+      },
+      "model": {
+        "n": 12875,
+        "beta": -0.008426600971148859,
+        "p": 3.972774511730201e-12,
+        "ci": [
+          -0.010807039934944489,
+          -0.006046162007353228
+        ],
+        "controls": [
+          "log_stars"
+        ]
+      }
+    },
+    "archived": {
+      "rank": {
+        "n": 12883,
+        "rho": -0.02731695059409545,
+        "p_rho": 0.0019297129471938723,
+        "tau": -0.02219399696571922,
+        "p_tau": 0.001953716959250951
+      },
+      "model": {
+        "n": 12883,
+        "beta": -0.010103060604665882,
+        "p": 1.4106268571401552e-19,
+        "ci": [
+          -0.012290732389210138,
+          -0.007915388820121626
+        ],
+        "controls": [
+          "log_stars"
+        ]
+      }
+    },
+    "positive_structure": {
+      "rank": {
+        "n": 12875,
+        "rho": -0.018171899973659172,
+        "p_rho": 0.03921723606887981,
+        "tau": -0.013411930901957915,
+        "p_tau": 0.0355911525905487
+      },
+      "model": {
+        "n": 12875,
+        "beta": -0.00970625684516697,
+        "p": 2.6273728289686205e-17,
+        "ci": [
+          -0.011954403954955527,
+          -0.007458109735378412
+        ],
+        "controls": [
+          "log_stars"
+        ]
+      }
+    }
+  },
+  "O3": {
+    "shares": {
+      "present": {
+        "n": 12883,
+        "mean": 0.33027822132298923,
+        "median": 0.0
+      },
+      "absent": {
+        "n": 269308,
+        "mean": 0.21140033497507416,
+        "median": 0.0
+      },
+      "delta": 0.1750472731506636,
+      "mann_whitney_p": 1.2350366622821595e-298,
+      "tested": [
+        12883,
+        50000
+      ]
+    },
+    "any_duplicate": {
+      "present": {
+        "n": 12883,
+        "mean": 0.4739579290537918,
+        "median": 0.0
+      },
+      "absent": {
+        "n": 269308,
+        "mean": 0.28876973576722564,
+        "median": 0.0
+      },
+      "delta": 0.1864979290537918,
+      "mann_whitney_p": 0.0,
+      "tested": [
+        12883,
+        50000
+      ]
+    },
+    "adjusted_odds": {
+      "n": 282191,
+      "beta": 0.459356459569551,
+      "p": 5.526091453713907e-122,
+      "ci": [
+        0.42102383242270214,
+        0.4976890867163999
+      ],
+      "controls": [
+        "log_stars",
+        "fork",
+        "log_skill_count"
+      ],
+      "odds_ratio": 1.5830548972875569,
+      "odds_ratio_ci": [
+        1.523520587162718,
+        1.6449156177752786
+      ]
+    }
+  },
+  "structure_flags": {
+    "files": 468307,
+    "marker_counts": {
+      "has_requirements": 365838,
+      "has_acceptance_criteria": 28413,
+      "has_success_criteria": 54405,
+      "has_edge_cases": 49029,
+      "has_dependencies": 34039,
+      "has_purpose": 73252,
+      "has_user_story": 55922,
+      "has_gherkin": 313180,
+      "is_tiny": 1188,
+      "has_unfilled_placeholder": 32237,
+      "has_lorem": 187,
+      "any_todo": 28928
+    }
+  },
+  "O4": {
+    "models": {
+      "editing": {
+        "adjusted": {
+          "n": 73030,
+          "beta": 0.2099719435946419,
+          "p": 0.019136810995231162,
+          "ci": [
+            0.03431556681532269,
+            0.3856283203739611
+          ],
+          "controls": [
+            "log_stars",
+            "spec_count",
+            "tool_count"
+          ]
+        },
+        "weighted": {
+          "n": 73030,
+          "beta": 0.27307542805174484,
+          "p": 0.0027179459527972042,
+          "ci": [
+            0.09454794449198381,
+            0.4516029116115059
+          ],
+          "controls": []
+        },
+        "contrast": {
+          "present": {
+            "n": 12883,
+            "mean": 2.7927792481774936,
+            "median": 1.0
+          },
+          "absent": {
+            "n": 60147,
+            "mean": 2.425407061307678,
+            "median": 1.0
+          },
+          "delta": 0.06191988356749212,
+          "mann_whitney_p": 3.251913826871391e-34,
+          "tested": [
+            12883,
+            50000
+          ]
+        }
+      },
+      "archived": {
+        "adjusted": {
+          "n": 73030,
+          "beta": 0.04098545985034048,
+          "p": 2.3707363652926037e-65,
+          "ci": [
+            0.03628027957722789,
+            0.04569064012345307
+          ],
+          "controls": [
+            "log_stars",
+            "spec_count",
+            "tool_count"
+          ]
+        },
+        "weighted": {
+          "n": 73030,
+          "beta": 0.028991875929388844,
+          "p": 6.091516594106192e-44,
+          "ci": [
+            0.024904709874491653,
+            0.03307904198428604
+          ],
+          "controls": []
+        },
+        "contrast": {
+          "present": {
+            "n": 12883,
+            "mean": 0.09277625113714819,
+            "median": 0.0
+          },
+          "absent": {
+            "n": 60147,
+            "mean": 0.034455458461904544,
+            "median": 0.0
+          },
+          "delta": 0.10673812776527214,
+          "mann_whitney_p": 0.0,
+          "tested": [
+            12883,
+            50000
+          ]
+        }
+      }
+    },
+    "balance_before": {
+      "log_stars": 0.4176769179490863,
+      "spec_count": 0.24245627850307636,
+      "tool_count": 0.27860810051763807
+    },
+    "balance_after": {
+      "log_stars": 9.074926843605017e-14,
+      "spec_count": 4.7262074183861936e-14,
+      "tool_count": 1.6647860454334527e-12
+    },
+    "log_spec_count_sensitivity": {
+      "editing": {
+        "adjusted": {
+          "n": 73030,
+          "beta": 0.526204319743777,
+          "p": 2.273784065608497e-08,
+          "ci": [
+            0.34169894310787186,
+            0.7107096963796822
+          ],
+          "controls": [
+            "log_stars",
+            "log_spec_count",
+            "tool_count"
+          ]
+        },
+        "weighted": {
+          "n": 73030,
+          "beta": 0.535341067931965,
+          "p": 1.809592820247639e-08,
+          "ci": [
+            0.3489498284993434,
+            0.7217323073645866
+          ],
+          "controls": []
+        }
+      },
+      "archived": {
+        "adjusted": {
+          "n": 73030,
+          "beta": -0.004735286770434427,
+          "p": 0.005364099659119095,
+          "ci": [
+            -0.00806859971863038,
+            -0.0014019738222384747
+          ],
+          "controls": [
+            "log_stars",
+            "log_spec_count",
+            "tool_count"
+          ]
+        },
+        "weighted": {
+          "n": 73030,
+          "beta": -0.005228317085652799,
+          "p": 0.012920271298435744,
+          "ci": [
+            -0.009350392965061618,
+            -0.0011062412062439794
+          ],
+          "controls": []
+        }
+      }
+    },
+    "specs_with_commit_count": 470795
+  },
+  "O5_snapshot": {
+    "first_field": {
+      "n": 6624,
+      "skill_first": 2281,
+      "spec_first": 2708,
+      "ties": 1635,
+      "median_days": 0.0,
+      "direction_p": 1.5919823249494572e-09,
+      "wilcoxon_p": 3.090247408747079e-17
+    },
+    "log_minimum": {
+      "n": 6624,
+      "skill_first": 2280,
+      "spec_first": 2709,
+      "ties": 1635,
+      "median_days": 0.0,
+      "direction_p": 1.3349938675297341e-09,
+      "wilcoxon_p": 1.9459632636184618e-17
+    },
+    "legacy_floor": {
+      "n": 6624,
+      "skill_first": 2281,
+      "spec_first": 2163,
+      "ties": 2180,
+      "median_days": 0.0,
+      "direction_p": 0.07923258803822973,
+      "wilcoxon_p": 3.8000041211610616e-09
+    },
+    "compared_dates": 6624,
+    "date_agreements": 6617
+  },
+  "O6": {
+    "total_repos": 581,
+    "total_distinct_prs": 5974,
+    "with_indexed_skills": 306,
+    "with_measured_composition": 273,
+    "compared_prs": 3904,
+    "detector_disagreement": 3,
+    "metrics": {
+      "native_scripts": {
+        "contrast": {
+          "present": {
+            "n": 86,
+            "mean": 0.9008097444998212,
+            "median": 1.0
+          },
+          "absent": {
+            "n": 187,
+            "mean": 0.8173139644977715,
+            "median": 1.0
+          },
+          "delta": 0.08487750279815942,
+          "mann_whitney_p": 0.20224472271111393,
+          "tested": [
+            86,
+            187
+          ]
+        },
+        "adjusted": {
+          "n": 273,
+          "beta": 0.08390117525522461,
+          "p": 0.006683297558371005,
+          "ci": [
+            0.02327080312683273,
+            0.1445315473836165
+          ],
+          "controls": [
+            "log_pr_count"
+          ]
+        },
+        "prs_with_flag": 1439,
+        "prs_without_flag": 2465
+      },
+      "extension_script": {
+        "contrast": {
+          "present": {
+            "n": 89,
+            "mean": 0.9021103353389488,
+            "median": 1.0
+          },
+          "absent": {
+            "n": 184,
+            "mean": 0.8153235301244645,
+            "median": 1.0
+          },
+          "delta": 0.08848314606741581,
+          "mann_whitney_p": 0.17975625907565929,
+          "tested": [
+            89,
+            184
+          ]
+        },
+        "adjusted": {
+          "n": 273,
+          "beta": 0.08709224961412226,
+          "p": 0.004603808197606593,
+          "ci": [
+            0.026850032057189922,
+            0.1473344671710546
+          ],
+          "controls": [
+            "log_pr_count"
+          ]
+        },
+        "prs_with_flag": 1465,
+        "prs_without_flag": 2439
+      }
+    }
+  },
+  "collection_end_utc": "2026-07-20 22:26:56.553671+00"
+}

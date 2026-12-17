@@ -1,0 +1,34 @@
+[
+  {
+    "dataset": "mvaccargiu/gitskills",
+    "revision": "ebab17454a7c236f8f26b183567f1a126f42e3f8",
+    "path": "data/repos/part-00000.parquet",
+    "local": "gitskills/repos/part-00000.parquet",
+    "bytes": 19653117,
+    "sha256": "3d66c362855893aebeb5c6d730697672eb67585cd8afe99e8c33786b2e5fde2e"
+  },
+  {
+    "dataset": "ShyAgarwal/specmine",
+    "revision": "ca682c69725fd476cd8a44bf39f1a4ba6969e67c",
+    "path": "data/kiro_files.parquet",
+    "local": "specmine/kiro_files.parquet",
+    "bytes": 13866773,
+    "sha256": "0c6488b92ab60759fada8a35e2a0f6f7d31435c97eb1378e0ba6cecee2b98c7c"
+  },
+  {
+    "dataset": "ShyAgarwal/specmine",
+    "revision": "ca682c69725fd476cd8a44bf39f1a4ba6969e67c",
+    "path": "data/spec_files.parquet",
+    "local": "specmine/spec_files.parquet",
+    "bytes": 675630759,
+    "sha256": "63c98823a0117ad5a77fd71b951650371784aefedd19d303a097685e11a38144"
+  },
+  {
+    "dataset": "hao-li/AIDev",
+    "revision": "b8dc67df93e7c11f6f20c84129db7232eb1ec253",
+    "path": "all_repository.parquet",
+    "local": "aidev/all_repository.parquet",
+    "bytes": 58452322,
+    "sha256": "ed4dce3ec60e82c64efae8a30b019c597fd3e26e2efb5e5601ef612f45de2700"
+  }
+]

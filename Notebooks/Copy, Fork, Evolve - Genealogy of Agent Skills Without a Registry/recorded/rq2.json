@@ -1,0 +1,513 @@
+{
+  "status": "historical_reconstruction",
+  "repositories": 10000,
+  "boundary_utc": "2026-07-20T22:26:56.553671+00:00",
+  "git": "git version 2.56.1.windows.1",
+  "workers": 12,
+  "O5": {
+    "core": {
+      "nonempty_versions": 394689,
+      "shared_versions": 32933,
+      "shared_version_share": 0.08344037964067912,
+      "divergent_ancestors": 3277,
+      "pairs": 8545,
+      "pair_types": {
+        "nonblank_body": 3431,
+        "header_only": 4932,
+        "blank_lines_or_endings": 182
+      },
+      "families_with_distinct_successor_bodies": 2090,
+      "illustrative_ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+      "illustrative_pairs": [
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "03a3a2157dff65a1904d70b3686d7a201d1c5504",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/python-security-auditor/SKILL.md",
+          "new_path": "skills/python-security-auditor/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "06b4b325f2ea7e1d5a7a0a82b32c0f4e0a4558ee",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/numpy/SKILL.md",
+          "new_path": "skills/numpy/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "0eba1503a45f8f82596d78d20629faff28c21d37",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/culture-index/SKILL.md",
+          "new_path": "skills/culture-index/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "199b1f80ea686a5833f008290e20dcc24b3a8bb3",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/operational-guidelines/SKILL.md",
+          "new_path": "skills/operational-guidelines/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "1c611e96edbfcfa838e63d5bd6944c4317441c12",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/jupyter-workflow/SKILL.md",
+          "new_path": "skills/jupyter-workflow/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "23af452df0be375170680799ff0d070cdcad8401",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/rust-security-auditor/SKILL.md",
+          "new_path": "skills/rust-security-auditor/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "338463b093aeb9ed505e69e0096fd87e28006f65",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/aws-serverless-eda/SKILL.md",
+          "new_path": "skills/aws-serverless-eda/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "39d67cbdcf94cb49ae0568d1ef6898acd69d5f4b",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/building-secure-contracts/SKILL.md",
+          "new_path": "skills/building-secure-contracts/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "3de70b111e6f191e8c9369b60cfd3acc3691d267",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/golang-security-auditor/SKILL.md",
+          "new_path": "skills/golang-security-auditor/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "40566d4e141797566f62946afcf9e291af523d7e",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/aws-mcp-setup/SKILL.md",
+          "new_path": "skills/aws-mcp-setup/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "4d46f2443a8fe941fbd80157b74d8da7c8a47f17",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/pandas/SKILL.md",
+          "new_path": "skills/pandas/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "537e52e685a4ccd75b18edc982a64670210c800d",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/literature-analysis/SKILL.md",
+          "new_path": "skills/literature-analysis/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "57242601d67eb08619abef97d23b023587562e64",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/publish-and-summary/SKILL.md",
+          "new_path": "skills/publish-and-summary/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "620345b59042e02e5348ee2b1a696a7233e1d113",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/great-tables/SKILL.md",
+          "new_path": "skills/great-tables/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "66fff5e06bdd6661dbffc71286f66414959c21df",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/scipy/SKILL.md",
+          "new_path": "skills/scipy/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "6a4b0aa22b8e0c48add0c6ab41d41dda7af0b9bb",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/observe-whatsapp/SKILL.md",
+          "new_path": "skills/observe-whatsapp/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "74a6e2520f2f4cb08f874f15c62bba50ea61670d",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/integrate-whatsapp/SKILL.md",
+          "new_path": "skills/integrate-whatsapp/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "840eb056f17ab8940d1bf444be61f3e8b4574acd",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/automate-whatsapp/SKILL.md",
+          "new_path": "skills/automate-whatsapp/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "8cdaba1d79472fcb9bc5d50bc669c255f7e68ad6",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/static-analysis/SKILL.md",
+          "new_path": "skills/static-analysis/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "97aa121389eb3f892af0fb91687a605ffecd0b8e",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/aws-cdk-development/SKILL.md",
+          "new_path": "skills/aws-cdk-development/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "98680272b72ff99412c5fc900926418701fde395",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/vercel-deploy-claimable/SKILL.md",
+          "new_path": "skills/vercel-deploy-claimable/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "9c7f195a9c8670078a5548400759ae418987434f",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/aws-cost-ops/SKILL.md",
+          "new_path": "skills/aws-cost-ops/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "9ccc11ec7be5355ba46e3c2d97d30b17c0416c1c",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/monte-carlo-treasury/SKILL.md",
+          "new_path": "skills/monte-carlo-treasury/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "9d85eda9c4210b263e5b3302142a51ba2247afc1",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/grimoire/SKILL.md",
+          "new_path": "skills/grimoire/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "a013234a3944ae259b3cb8ea03763c447607fa7f",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/workflow-skill-design/SKILL.md",
+          "new_path": "skills/workflow-skill-design/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "a14f1dab70e5539afff052f11343a0e542096df8",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/polyfile/SKILL.md",
+          "new_path": "skills/polyfile/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "a7e017b43704941fe07e58a13271a7fac4623bf1",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/rails-upgrade/SKILL.md",
+          "new_path": "skills/rails-upgrade/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "aba4c6d57eec2ac507286e3c2a6a6a1e4e698b76",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/research-engineer/SKILL.md",
+          "new_path": "skills/research-engineer/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "ad62e050c98e5ff85147d02af6a1f44851fe9b0d",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/monte-carlo-vulnerability-detection/SKILL.md",
+          "new_path": "skills/monte-carlo-vulnerability-detection/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "b465de5adec7aebf544c3cb6e9ebcf23f65116f9",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/aws-common/SKILL.md",
+          "new_path": "skills/aws-common/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "b4e1d38242bd9ceb0c421185534338f6e26e0832",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/open-source-context/SKILL.md",
+          "new_path": "skills/open-source-context/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "b50e453855a57c89bb80fff295997ea294108bbf",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/quantitative-analysis/SKILL.md",
+          "new_path": "skills/quantitative-analysis/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "b57804e09f7f86d771d5167d6a9891de1244253e",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/paper-analysis/SKILL.md",
+          "new_path": "skills/paper-analysis/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "bb62ac81c3ebd1be8df6f832ac8ae65fad59c99f",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/data-visualization/SKILL.md",
+          "new_path": "skills/data-visualization/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "beabd5afcd41b9b76295e61884d710db2c2862b2",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/osint-evals/SKILL.md",
+          "new_path": "skills/osint-evals/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "c96dfeb701d614011c4878b54b98d09023c0dfe8",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/yara-authoring/SKILL.md",
+          "new_path": "skills/yara-authoring/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "cacdce25fa174bac282181b1575302a167e93775",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/aws-agentic-ai/SKILL.md",
+          "new_path": "skills/aws-agentic-ai/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "d7c99c5f96141dcd53c741626a7b3755f747d09b",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/pygraphistry/SKILL.md",
+          "new_path": "skills/pygraphistry/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "d85277d6d9bfe4e86cdb58aad2924a1477e84c17",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/umap/SKILL.md",
+          "new_path": "skills/umap/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "ddbd60e56d3d5a09789fdba9cde8a9462c039301",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/risk-modeling/SKILL.md",
+          "new_path": "skills/risk-modeling/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "e5ed54de0a010089a83ae3a896dc1da16cf1abd7",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/proof-of-vulnerability/SKILL.md",
+          "new_path": "skills/proof-of-vulnerability/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "ead9f842895325ded8e8a2a8fe6b960c6b550183",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/security-skill-creator/SKILL.md",
+          "new_path": "skills/security-skill-creator/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "ec47b0558bf46356c7f579b5e98f4c36bd51274e",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/testing-handbook-skills/SKILL.md",
+          "new_path": "skills/testing-handbook-skills/SKILL.md"
+        },
+        {
+          "ancestor": "1becba2bb0a80e7b9b0a7715f15e56512a7e5f7e",
+          "successor": "ee6203fdc5e95fe8aedb35b5b660859e481b1fe4",
+          "change": "header_only",
+          "repository": "DorianGallo/antigravity-awesome-skills-local",
+          "commit": "93d6badcee41fbacc26b427d3f8d5665ea25b7e6",
+          "old_path": "skills/it-depends/SKILL.md",
+          "new_path": "skills/it-depends/SKILL.md"
+        }
+      ]
+    },
+    "core_pre_boundary": {
+      "nonempty_versions": 266385,
+      "shared_versions": 31049,
+      "shared_version_share": 0.116556863186741,
+      "divergent_ancestors": 2615
+    },
+    "broader": {
+      "nonempty_versions": 1218090,
+      "shared_versions": 80158,
+      "shared_version_share": 0.0658063033109212,
+      "divergent_ancestors": 5143
+    },
+    "broader_pre_boundary": {
+      "nonempty_versions": 790803,
+      "shared_versions": 68704,
+      "shared_version_share": 0.0868787801766053,
+      "divergent_ancestors": 3688
+    },
+    "by_artifact_type": {
+      "skill_md": {
+        "nonempty_versions": 392195,
+        "shared_versions": 32922,
+        "shared_version_share": 0.08394293654942057
+      },
+      "agent_guidance": {
+        "nonempty_versions": 136201,
+        "shared_versions": 2036,
+        "shared_version_share": 0.014948495238654635
+      },
+      "skill_script": {
+        "nonempty_versions": 149157,
+        "shared_versions": 9544,
+        "shared_version_share": 0.06398626950126377
+      },
+      "skill_resource": {
+        "nonempty_versions": 543899,
+        "shared_versions": 34528,
+        "shared_version_share": 0.06348237448496871
+      }
+    }
+  },
+  "O7": {
+    "core": {
+      "pre_boundary_events": 611448,
+      "pre_boundary_repositories": 9937,
+      "pre_boundary_renames": 55136,
+      "pre_boundary_deletions": 41755,
+      "pre_boundary_rename_percent": 9.017283562952205,
+      "pre_boundary_deletion_percent": 6.828871792858918,
+      "available_events": 840858,
+      "available_repositories": 9978,
+      "available_renames": 63313,
+      "available_deletions": 75187,
+      "same_blob_delete_add_pairs": 0
+    },
+    "broader": {
+      "pre_boundary_events": 1936105,
+      "pre_boundary_repositories": 9944,
+      "pre_boundary_renames": 152271,
+      "pre_boundary_deletions": 247048,
+      "pre_boundary_rename_percent": 7.8648110510535325,
+      "pre_boundary_deletion_percent": 12.760051753391474,
+      "available_events": 2893396,
+      "available_repositories": 9988,
+      "available_renames": 183004,
+      "available_deletions": 361630,
+      "same_blob_delete_add_pairs": 0
+    }
+  },
+  "O6": {
+    "examined": 1500,
+    "with_introduced_cue": 52,
+    "with_introduced_cue_percent": 3.466666666666667,
+    "with_code_context": 1042,
+    "with_code_context_and_cue": 44,
+    "repositories": 20,
+    "binary_pairs_skipped": 0,
+    "counts_by_cue": {
+      "filesystem": 10,
+      "shell": 25,
+      "network": 9,
+      "credentials": 9,
+      "package_install": 7
+    },
+    "code_context_by_cue": {
+      "filesystem": 10,
+      "shell": 25,
+      "network": 7,
+      "credentials": 3,
+      "package_install": 6
+    }
+  },
+  "pilot_top_two_changes": 961
+}
