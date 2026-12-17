@@ -1,0 +1,857 @@
+{
+  "artifact_window": {
+    "all_lineages": 323003,
+    "non_additions": 1932,
+    "additions": 321071,
+    "unmeasured_additions": 47,
+    "measured_additions": 321024,
+    "complete": 53297,
+    "short": 267727,
+    "starts_too_late": 24136,
+    "has_calendar_room": 243591,
+    "short_with_edit": 39126,
+    "short_with_deletion_before_edit": 20502,
+    "short_with_neither": 208099,
+    "incidence": {
+      "starts": 321024,
+      "horizons": {
+        "30": {
+          "edit": 0.22276391543985652,
+          "deletion": 0.11182022704932809
+        },
+        "90": {
+          "edit": 0.3425937800441646,
+          "deletion": 0.16125860614328863
+        },
+        "180": {
+          "edit": 0.4133623986963709,
+          "deletion": 0.22510141287788293
+        }
+      }
+    },
+    "rates": {
+      "placement": {
+        "eligible": 53297,
+        "edited": 20341,
+        "rate": 0.38165375161828996,
+        "repositories": 2599,
+        "components": 1594
+      },
+      "hashes": 41437,
+      "repeated_hashes": 5347,
+      "placements_with_repeat": 17207,
+      "hash_weighted_rate": 0.42930894385075413,
+      "earliest_edited": 17839,
+      "earliest_rate": 0.4305089654173806
+    }
+  },
+  "reuse_graph": {
+    "all": {
+      "component_count": 1594,
+      "largest_lineages": 39385,
+      "largest_repositories": 984,
+      "largest_rate": 0.32644407769455375
+    },
+    "hash_present_in_canonical": {
+      "component_count": 1833,
+      "largest_lineages": 35356,
+      "largest_repositories": 755,
+      "largest_rate": 0.287758796243919
+    },
+    "canonical_edges_only": {
+      "component_count": 1867,
+      "largest_lineages": 34717,
+      "largest_repositories": 717,
+      "largest_rate": 0.2808710430048679
+    }
+  },
+  "repository_window": {
+    "all_lineages": 323003,
+    "non_additions": 1932,
+    "additions": 321071,
+    "unmeasured_additions": 47,
+    "measured_additions": 321024,
+    "complete": 152923,
+    "short": 168101,
+    "starts_too_late": 24136,
+    "has_calendar_room": 143965,
+    "short_with_edit": 23696,
+    "short_with_deletion_before_edit": 14066,
+    "short_with_neither": 130339,
+    "incidence": {
+      "starts": 321024,
+      "horizons": {
+        "30": {
+          "edit": 0.19022353939562817,
+          "deletion": 0.09543296037202827
+        },
+        "90": {
+          "edit": 0.24005284864591522,
+          "deletion": 0.1150667450980531
+        },
+        "180": {
+          "edit": 0.2856643894963469,
+          "deletion": 0.15326799997806687
+        }
+      }
+    },
+    "rates": {
+      "placement": {
+        "eligible": 152923,
+        "edited": 35771,
+        "rate": 0.23391510760317283,
+        "repositories": 3736,
+        "components": 2396
+      },
+      "hashes": 73134,
+      "repeated_hashes": 12733,
+      "placements_with_repeat": 92522,
+      "hash_weighted_rate": 0.2999746217814234,
+      "earliest_edited": 22483,
+      "earliest_rate": 0.3074219925069051
+    },
+    "newly_eligible": {
+      "eligible": 99626,
+      "edited": 15430,
+      "rate": 0.15487924838897477,
+      "repositories": 1377,
+      "components": 926
+    }
+  },
+  "headings": [
+    {
+      "kind": "canonical",
+      "placements": 53297,
+      "edit_rate": 0.38165375161828996,
+      "median_headings_per_100_words": 1.9935691318327973,
+      "without_headings_rate": 0.03450475636527384,
+      "heading_sd": 1.6132032410197197,
+      "heading_odds_ratio": 0.8584088722540434,
+      "heading_interval": [
+        0.8126518850959917,
+        0.9067422416394428
+      ]
+    },
+    {
+      "kind": "pooled",
+      "placements": 263679,
+      "edit_rate": 0.2005127446630183,
+      "median_headings_per_100_words": 1.1435832274459976,
+      "without_headings_rate": 0.3603358629242374,
+      "heading_sd": 2.209372387762905,
+      "heading_odds_ratio": 1.2875111018399767,
+      "heading_interval": [
+        1.2631091473319165,
+        1.3123844767198007
+      ]
+    },
+    {
+      "kind": "noncanonical",
+      "placements": 210382,
+      "edit_rate": 0.15462349440541492,
+      "median_headings_per_100_words": 0.6116207951070336,
+      "without_headings_rate": 0.4428800943046458,
+      "heading_sd": 2.307640807831208,
+      "heading_odds_ratio": 1.3100527452354207,
+      "heading_interval": [
+        1.2861306293395967,
+        1.3344198140900487
+      ]
+    },
+    {
+      "kind": "skill_folder_markdown",
+      "placements": 93442,
+      "edit_rate": 0.16344898439673808,
+      "median_headings_per_100_words": 2.0860495436766624,
+      "without_headings_rate": 0.011622182744376191,
+      "heading_sd": 2.319038758586514,
+      "heading_odds_ratio": 0.9918674861454103,
+      "heading_interval": [
+        0.9477225735089427,
+        1.0380686685871503
+      ]
+    },
+    {
+      "kind": "skill_folder_other",
+      "placements": 106806,
+      "edit_rate": 0.11504971630807258,
+      "median_headings_per_100_words": 0.0,
+      "without_headings_rate": 0.8528359829972099,
+      "heading_sd": 1.5226836634422105,
+      "heading_odds_ratio": 1.293105366130663,
+      "heading_interval": [
+        1.255250913130345,
+        1.3321013913831614
+      ]
+    },
+    {
+      "kind": "other_guidance",
+      "placements": 10134,
+      "edit_rate": 0.49032958358002765,
+      "median_headings_per_100_words": 2.094240837696335,
+      "without_headings_rate": 0.09867771857114664,
+      "heading_sd": 3.067022861014874,
+      "heading_odds_ratio": 1.1215772305828153,
+      "heading_interval": [
+        1.0277864835961736,
+        1.2239268605288176
+      ]
+    }
+  ],
+  "prediction": {
+    "all": {
+      "future": {
+        "train": 9740,
+        "test": 4690,
+        "test_components": 638,
+        "cutoff": 1778699787.0,
+        "train_prevalence": 0.3083162217659138,
+        "prevalence_baseline": {
+          "brier": 0.3251611679681671,
+          "repository_brier": 0.3323820960136194,
+          "auroc": 0.5,
+          "average_precision": 0.6002132196162047
+        },
+        "logistic": {
+          "all": {
+            "lineages": 4690,
+            "components": 638,
+            "prevalence": 0.6002132196162047,
+            "context": {
+              "component_brier": 0.334558330048392,
+              "brier": 0.3219103719734233,
+              "repository_brier": 0.33503814120812125,
+              "auroc": 0.5149811722912966,
+              "average_precision": 0.6034102064529733
+            },
+            "structure": {
+              "component_brier": 0.32064764700696496,
+              "brier": 0.3122718490367427,
+              "repository_brier": 0.32122713861674373,
+              "auroc": 0.5060321610420366,
+              "average_precision": 0.5999788131569364
+            },
+            "difference": -0.009638522936680606,
+            "interval": [
+              -0.015589684450319599,
+              -0.0028781904377827667
+            ],
+            "component_difference": {
+              "difference": -0.013910683041427091,
+              "interval": [
+                -0.017755402984988292,
+                -0.00973035176970221
+              ]
+            }
+          },
+          "others": {
+            "lineages": 4690,
+            "components": 638,
+            "prevalence": 0.6002132196162047,
+            "context": {
+              "component_brier": 0.334558330048392,
+              "brier": 0.3219103719734233,
+              "repository_brier": 0.33503814120812125,
+              "auroc": 0.5149811722912966,
+              "average_precision": 0.6034102064529733
+            },
+            "structure": {
+              "component_brier": 0.32064764700696496,
+              "brier": 0.3122718490367427,
+              "repository_brier": 0.32122713861674373,
+              "auroc": 0.5060321610420366,
+              "average_precision": 0.5999788131569364
+            },
+            "difference": -0.009638522936680606,
+            "interval": [
+              -0.015589684450319599,
+              -0.0028781904377827667
+            ],
+            "component_difference": {
+              "difference": -0.013910683041427091,
+              "interval": [
+                -0.017755402984988292,
+                -0.00973035176970221
+              ]
+            }
+          }
+        },
+        "forest": {
+          "all": {
+            "lineages": 4690,
+            "components": 638,
+            "prevalence": 0.6002132196162047,
+            "context": {
+              "component_brier": 0.26715345902951365,
+              "brier": 0.25764668757194376,
+              "repository_brier": 0.26754983852394965,
+              "auroc": 0.5882335109532267,
+              "average_precision": 0.664971668338225
+            },
+            "structure": {
+              "component_brier": 0.2679034722129176,
+              "brier": 0.2536542023789515,
+              "repository_brier": 0.26823342747488416,
+              "auroc": 0.5979404618117229,
+              "average_precision": 0.6739013903625415
+            },
+            "difference": -0.003992485192992297,
+            "interval": [
+              -0.008236286333076295,
+              6.630722384745309e-05
+            ],
+            "component_difference": {
+              "difference": 0.0007500131834039095,
+              "interval": [
+                -0.0033211671258797856,
+                0.005167317448037263
+              ]
+            }
+          },
+          "others": {
+            "lineages": 4690,
+            "components": 638,
+            "prevalence": 0.6002132196162047,
+            "context": {
+              "component_brier": 0.26715345902951365,
+              "brier": 0.25764668757194376,
+              "repository_brier": 0.26754983852394965,
+              "auroc": 0.5882335109532267,
+              "average_precision": 0.664971668338225
+            },
+            "structure": {
+              "component_brier": 0.2679034722129176,
+              "brier": 0.2536542023789515,
+              "repository_brier": 0.26823342747488416,
+              "auroc": 0.5979404618117229,
+              "average_precision": 0.6739013903625415
+            },
+            "difference": -0.003992485192992297,
+            "interval": [
+              -0.008236286333076295,
+              6.630722384745309e-05
+            ],
+            "component_difference": {
+              "difference": 0.0007500131834039095,
+              "interval": [
+                -0.0033211671258797856,
+                0.005167317448037263
+              ]
+            }
+          }
+        }
+      },
+      "grouped": {
+        "train": 10416,
+        "test": 42881,
+        "test_components": 399,
+        "cutoff": null,
+        "train_prevalence": 0.5282258064516129,
+        "prevalence_baseline": {
+          "brier": 0.2594873825279751,
+          "repository_brier": 0.253562189079194,
+          "auroc": 0.5,
+          "average_precision": 0.34605069844453257
+        },
+        "logistic": {
+          "all": {
+            "lineages": 42881,
+            "components": 399,
+            "prevalence": 0.34605069844453257,
+            "context": {
+              "component_brier": 0.24144406328196868,
+              "brier": 0.2720127976684758,
+              "repository_brier": 0.2516173899274738,
+              "auroc": 0.5759944316194447,
+              "average_precision": 0.414830175057245
+            },
+            "structure": {
+              "component_brier": 0.24041171871315095,
+              "brier": 0.2769818126971078,
+              "repository_brier": 0.2541992805077965,
+              "auroc": 0.5646309592728733,
+              "average_precision": 0.40907402968936724
+            },
+            "difference": 0.0049690150286320015,
+            "interval": [
+              -0.0033028135283709537,
+              0.005352201429839515
+            ],
+            "component_difference": {
+              "difference": -0.0010323445688176832,
+              "interval": [
+                -0.005027522804211237,
+                0.002156544644741171
+              ]
+            }
+          },
+          "largest": {
+            "lineages": 39385,
+            "components": 1,
+            "prevalence": 0.32644407769455375,
+            "context": {
+              "component_brier": 0.27588582180614746,
+              "brier": 0.2758858218061474,
+              "repository_brier": 0.25585276710781846,
+              "auroc": 0.5807243394632411,
+              "average_precision": 0.3996778907487901
+            },
+            "structure": {
+              "component_brier": 0.2813762550859003,
+              "brier": 0.28137625508590036,
+              "repository_brier": 0.2599209110973489,
+              "auroc": 0.5672360648867149,
+              "average_precision": 0.3920500402282055
+            },
+            "difference": 0.005490433279752931,
+            "interval": null,
+            "component_difference": {
+              "difference": 0.005490433279752931,
+              "interval": null
+            }
+          },
+          "others": {
+            "lineages": 3496,
+            "components": 398,
+            "prevalence": 0.566933638443936,
+            "context": {
+              "component_brier": 0.2413575262002496,
+              "brier": 0.22838034467585627,
+              "repository_brier": 0.24125019802334655,
+              "auroc": 0.6500492543859064,
+              "average_precision": 0.6921567932919921
+            },
+            "structure": {
+              "component_brier": 0.24030879274236516,
+              "brier": 0.2274752012890427,
+              "repository_brier": 0.2401940951841159,
+              "auroc": 0.6530716674642455,
+              "average_precision": 0.6988202545252051
+            },
+            "difference": -0.0009051433868135928,
+            "interval": [
+              -0.0036719734394962105,
+              0.0022279188486171012
+            ],
+            "component_difference": {
+              "difference": -0.0010487334578844435,
+              "interval": [
+                -0.004710994000645462,
+                0.0023963029572852132
+              ]
+            }
+          }
+        },
+        "forest": {
+          "all": {
+            "lineages": 42881,
+            "components": 399,
+            "prevalence": 0.34605069844453257,
+            "context": {
+              "component_brier": 0.2435897654573146,
+              "brier": 0.28093198338735775,
+              "repository_brier": 0.25275914571890135,
+              "auroc": 0.5570865215467067,
+              "average_precision": 0.43388159112911534
+            },
+            "structure": {
+              "component_brier": 0.237106290287326,
+              "brier": 0.2719611522503845,
+              "repository_brier": 0.2530452106657665,
+              "auroc": 0.5802904663154873,
+              "average_precision": 0.45912078088602537
+            },
+            "difference": -0.008970831136973294,
+            "interval": [
+              -0.009333598914759074,
+              -0.0017319930288858432
+            ],
+            "component_difference": {
+              "difference": -0.006483475169988536,
+              "interval": [
+                -0.012191038964637642,
+                -0.0011867945583363864
+              ]
+            }
+          },
+          "largest": {
+            "lineages": 39385,
+            "components": 1,
+            "prevalence": 0.32644407769455375,
+            "context": {
+              "component_brier": 0.2849091447339681,
+              "brier": 0.2849091447339681,
+              "repository_brier": 0.25655934346395004,
+              "auroc": 0.5634325711362616,
+              "average_precision": 0.4244499060382146
+            },
+            "structure": {
+              "component_brier": 0.2755820345725028,
+              "brier": 0.27558203457250285,
+              "repository_brier": 0.25959522206751245,
+              "auroc": 0.5836612557657288,
+              "average_precision": 0.44887288836243594
+            },
+            "difference": -0.009327110161465299,
+            "interval": null,
+            "component_difference": {
+              "difference": -0.009327110161465297,
+              "interval": null
+            }
+          },
+          "others": {
+            "lineages": 3496,
+            "components": 398,
+            "prevalence": 0.566933638443936,
+            "context": {
+              "component_brier": 0.24348594792144357,
+              "brier": 0.23612634847996414,
+              "repository_brier": 0.24345716914893129,
+              "auroc": 0.617528196303055,
+              "average_precision": 0.6648205182260142
+            },
+            "structure": {
+              "component_brier": 0.23700961756299138,
+              "brier": 0.2311692614447121,
+              "repository_brier": 0.2370123469361199,
+              "auroc": 0.6515847048802499,
+              "average_precision": 0.6884600730494176
+            },
+            "difference": -0.004957087035252015,
+            "interval": [
+              -0.0091682017218498,
+              -0.0009609079836801668
+            ],
+            "component_difference": {
+              "difference": -0.006476330358452162,
+              "interval": [
+                -0.012743007816748064,
+                -0.0005629099510520727
+              ]
+            }
+          }
+        }
+      }
+    },
+    "earliest": {
+      "future": {
+        "train": 7602,
+        "test": 4126,
+        "test_components": 644,
+        "cutoff": 1778640750.0,
+        "train_prevalence": 0.31478558274138385,
+        "prevalence_baseline": {
+          "brier": 0.32685970453911284,
+          "repository_brier": 0.3270745358000637,
+          "auroc": 0.5,
+          "average_precision": 0.6148812409112943
+        },
+        "logistic": {
+          "all": {
+            "lineages": 4126,
+            "components": 644,
+            "prevalence": 0.6148812409112943,
+            "context": {
+              "component_brier": 0.3277176191213843,
+              "brier": 0.32225360341847065,
+              "repository_brier": 0.32790767523357006,
+              "auroc": 0.5926302057429218,
+              "average_precision": 0.6930149738011981
+            },
+            "structure": {
+              "component_brier": 0.31373649645957574,
+              "brier": 0.30871678975114053,
+              "repository_brier": 0.3139710399730382,
+              "auroc": 0.5476900339419635,
+              "average_precision": 0.6607175369742349
+            },
+            "difference": -0.013536813667330115,
+            "interval": [
+              -0.019963076941680057,
+              -0.006148417600719305
+            ],
+            "component_difference": {
+              "difference": -0.013981122661808528,
+              "interval": [
+                -0.018153600812619825,
+                -0.01022651622465153
+              ]
+            }
+          }
+        },
+        "forest": {
+          "all": {
+            "lineages": 4126,
+            "components": 644,
+            "prevalence": 0.6148812409112943,
+            "context": {
+              "component_brier": 0.2665755109112478,
+              "brier": 0.25620694606892774,
+              "repository_brier": 0.26666509170332503,
+              "auroc": 0.5641544784762607,
+              "average_precision": 0.6741724885824429
+            },
+            "structure": {
+              "component_brier": 0.2641756353176664,
+              "brier": 0.25034305936916434,
+              "repository_brier": 0.2642514528937828,
+              "auroc": 0.5888769434521381,
+              "average_precision": 0.6955190527932238
+            },
+            "difference": -0.005863886699763388,
+            "interval": [
+              -0.01143109498745218,
+              -0.0012616277977873667
+            ],
+            "component_difference": {
+              "difference": -0.002399875593581391,
+              "interval": [
+                -0.007558386387702514,
+                0.002567877585975003
+              ]
+            }
+          }
+        }
+      },
+      "grouped": {
+        "train": 9657,
+        "test": 31780,
+        "test_components": 399,
+        "cutoff": null,
+        "train_prevalence": 0.5337061199130164,
+        "prevalence_baseline": {
+          "brier": 0.25793459933023993,
+          "repository_brier": 0.25300550446847536,
+          "auroc": 0.5,
+          "average_precision": 0.3991504090623033
+        },
+        "logistic": {
+          "all": {
+            "lineages": 31780,
+            "components": 399,
+            "prevalence": 0.3991504090623033,
+            "context": {
+              "component_brier": 0.24031070119515735,
+              "brier": 0.26667414879114154,
+              "repository_brier": 0.2513683097071633,
+              "auroc": 0.5805365327378418,
+              "average_precision": 0.47206877583489354
+            },
+            "structure": {
+              "component_brier": 0.23956573447607044,
+              "brier": 0.27245726658414066,
+              "repository_brier": 0.25361950847314957,
+              "auroc": 0.564420647215141,
+              "average_precision": 0.46290060100818375
+            },
+            "difference": 0.005783117792999085,
+            "interval": [
+              -0.003426221631739054,
+              0.006330833374015692
+            ],
+            "component_difference": {
+              "difference": -0.0007449667190868949,
+              "interval": [
+                -0.004517692556825255,
+                0.00231109962557429
+              ]
+            }
+          }
+        },
+        "forest": {
+          "all": {
+            "lineages": 31780,
+            "components": 399,
+            "prevalence": 0.3991504090623033,
+            "context": {
+              "component_brier": 0.24307204310317107,
+              "brier": 0.2782942315430197,
+              "repository_brier": 0.25274460404137006,
+              "auroc": 0.5549653140847223,
+              "average_precision": 0.48783558698681906
+            },
+            "structure": {
+              "component_brier": 0.23741660678722065,
+              "brier": 0.2655522868045427,
+              "repository_brier": 0.25175011077090176,
+              "auroc": 0.5967162486428923,
+              "average_precision": 0.5314276588743351
+            },
+            "difference": -0.012741944738476979,
+            "interval": [
+              -0.013434718891103235,
+              -0.001365636781727655
+            ],
+            "component_difference": {
+              "difference": -0.0056554363159504115,
+              "interval": [
+                -0.011351607185724408,
+                -2.239356927641198e-05
+              ]
+            }
+          }
+        }
+      }
+    },
+    "outside": {
+      "future": {
+        "train": 2192,
+        "test": 3865,
+        "test_components": 511,
+        "cutoff": 1779704685.0,
+        "train_prevalence": 0.49954379562043794,
+        "prevalence_baseline": {
+          "brier": 0.25008625546854224,
+          "repository_brier": 0.25010387940798956,
+          "auroc": 0.5,
+          "average_precision": 0.5943078913324709
+        },
+        "logistic": {
+          "all": {
+            "lineages": 3865,
+            "components": 511,
+            "prevalence": 0.5943078913324709,
+            "context": {
+              "component_brier": 0.2402704996396306,
+              "brier": 0.22783072013501451,
+              "repository_brier": 0.2400712942343054,
+              "auroc": 0.6412885762707348,
+              "average_precision": 0.7186461981756238
+            },
+            "structure": {
+              "component_brier": 0.23666841682481193,
+              "brier": 0.2254229693976441,
+              "repository_brier": 0.23634532397821367,
+              "auroc": 0.6451214927634092,
+              "average_precision": 0.7137581320317922
+            },
+            "difference": -0.002407750737370419,
+            "interval": [
+              -0.009875108780226051,
+              0.005504625951900247
+            ],
+            "component_difference": {
+              "difference": -0.0036020828148186582,
+              "interval": [
+                -0.00904578726207067,
+                0.002465664594991905
+              ]
+            }
+          }
+        },
+        "forest": {
+          "all": {
+            "lineages": 3865,
+            "components": 511,
+            "prevalence": 0.5943078913324709,
+            "context": {
+              "component_brier": 0.24904612824353947,
+              "brier": 0.24011422660337056,
+              "repository_brier": 0.24892263669767062,
+              "auroc": 0.585145859061953,
+              "average_precision": 0.6663688078785106
+            },
+            "structure": {
+              "component_brier": 0.23496693040349032,
+              "brier": 0.22852098853456984,
+              "repository_brier": 0.2346768246448847,
+              "auroc": 0.6327884141249012,
+              "average_precision": 0.7030211833135387
+            },
+            "difference": -0.01159323806880069,
+            "interval": [
+              -0.020646973656989396,
+              -0.0018657710675195078
+            ],
+            "component_difference": {
+              "difference": -0.014079197840049188,
+              "interval": [
+                -0.022660102582028465,
+                -0.006191043129649487
+              ]
+            }
+          }
+        }
+      },
+      "grouped": {
+        "train": 10720,
+        "test": 3192,
+        "test_components": 399,
+        "cutoff": null,
+        "train_prevalence": 0.5360074626865672,
+        "prevalence_baseline": {
+          "brier": 0.24809286587696125,
+          "repository_brier": 0.2449271736670384,
+          "auroc": 0.5,
+          "average_precision": 0.5444862155388471
+        },
+        "logistic": {
+          "all": {
+            "lineages": 3192,
+            "components": 399,
+            "prevalence": 0.5444862155388471,
+            "context": {
+              "component_brier": 0.24310652254933812,
+              "brier": 0.23347102421583601,
+              "repository_brier": 0.24284289529875358,
+              "auroc": 0.6390339415255404,
+              "average_precision": 0.6736569937673078
+            },
+            "structure": {
+              "component_brier": 0.24411365541419805,
+              "brier": 0.2333764749411543,
+              "repository_brier": 0.2438591860893605,
+              "auroc": 0.6454414076164638,
+              "average_precision": 0.6720780342026031
+            },
+            "difference": -9.454927468168107e-05,
+            "interval": [
+              -0.005665665223542226,
+              0.004361072624630592
+            ],
+            "component_difference": {
+              "difference": 0.001007132864859923,
+              "interval": [
+                -0.0019240579323786876,
+                0.004025916996415734
+              ]
+            }
+          }
+        },
+        "forest": {
+          "all": {
+            "lineages": 3192,
+            "components": 399,
+            "prevalence": 0.5444862155388471,
+            "context": {
+              "component_brier": 0.23792786931016272,
+              "brier": 0.23546352321823288,
+              "repository_brier": 0.23807075605961409,
+              "auroc": 0.61756109490426,
+              "average_precision": 0.6501485628582107
+            },
+            "structure": {
+              "component_brier": 0.23517382346637236,
+              "brier": 0.23302321853184915,
+              "repository_brier": 0.23522328296199696,
+              "auroc": 0.6382793072718725,
+              "average_precision": 0.650249373551055
+            },
+            "difference": -0.0024403046863837384,
+            "interval": [
+              -0.007286452402710494,
+              0.0026163591798572675
+            ],
+            "component_difference": {
+              "difference": -0.0027540458437903107,
+              "interval": [
+                -0.00811664787701239,
+                0.0030192837603575514
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

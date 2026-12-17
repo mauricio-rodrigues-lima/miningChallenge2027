@@ -1,0 +1,70 @@
+{
+  "review": {
+    "n": 120,
+    "with_any_flag": 8,
+    "with_any_person_related_flag": 4,
+    "flagged_inputs": {
+      "email_like_nonplaceholder": 1,
+      "possible_account_profile": 2,
+      "repository_link": 5,
+      "local_user_directory": 2,
+      "possible_author_byline": 0
+    },
+    "checkpoint_hashes_verified": 21,
+    "adjudicated_cases": 7
+  },
+  "documentary": {
+    "sessions": {
+      "n": 40,
+      "with_any_flag": 8,
+      "with_any_person_related_flag": 0,
+      "flagged_inputs": {
+        "email_like_nonplaceholder": 0,
+        "possible_account_profile": 0,
+        "repository_link": 8,
+        "local_user_directory": 0,
+        "possible_author_byline": 0
+      }
+    },
+    "tasks_original": {
+      "n": 10,
+      "with_any_flag": 2,
+      "with_any_person_related_flag": 0,
+      "flagged_inputs": {
+        "email_like_nonplaceholder": 0,
+        "possible_account_profile": 0,
+        "repository_link": 2,
+        "local_user_directory": 0,
+        "possible_author_byline": 0
+      }
+    },
+    "prompt_hashes_verified": 40
+  },
+  "controlled": {
+    "sessions": {
+      "n": 48,
+      "with_any_flag": 0,
+      "with_any_person_related_flag": 0,
+      "flagged_inputs": {
+        "email_like_nonplaceholder": 0,
+        "possible_account_profile": 0,
+        "repository_link": 0,
+        "local_user_directory": 0,
+        "possible_author_byline": 0
+      }
+    },
+    "tasks_original": {
+      "n": 12,
+      "with_any_flag": 0,
+      "with_any_person_related_flag": 0,
+      "flagged_inputs": {
+        "email_like_nonplaceholder": 0,
+        "possible_account_profile": 0,
+        "repository_link": 0,
+        "local_user_directory": 0,
+        "possible_author_byline": 0
+      }
+    },
+    "prompt_hashes_verified": 48
+  }
+}

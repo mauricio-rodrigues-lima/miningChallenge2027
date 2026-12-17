@@ -1,0 +1,120 @@
+{
+  "model": "gpt-6.1-sol",
+  "tasks": 12,
+  "pairs": 24,
+  "outcome": {
+    "original": {
+      "attempted": 24,
+      "passed": 24,
+      "technical": 0
+    },
+    "spacing": {
+      "attempted": 24,
+      "passed": 24,
+      "technical": 0
+    }
+  },
+  "metrics": {
+    "elapsed": {
+      "tasks": 12,
+      "pairs": 24,
+      "original": 9.517909262500021,
+      "spacing": 10.299957595833462,
+      "difference": 0.7820483333334399,
+      "interval": [
+        -0.00742532489588446,
+        1.5501887663542568
+      ]
+    },
+    "success": {
+      "tasks": 12,
+      "pairs": 24,
+      "original": 1.0,
+      "spacing": 1.0,
+      "difference": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "churn_lines": {
+      "tasks": 12,
+      "pairs": 24,
+      "original": 2.0,
+      "spacing": 2.0,
+      "difference": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "churn_characters": {
+      "tasks": 12,
+      "pairs": 24,
+      "original": 3.0,
+      "spacing": 3.0,
+      "difference": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "source_churn_lines": {
+      "tasks": 12,
+      "pairs": 24,
+      "original": 3.0,
+      "spacing": 3.0,
+      "difference": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "source_churn_characters": {
+      "tasks": 12,
+      "pairs": 24,
+      "original": 5.0,
+      "spacing": 5.0,
+      "difference": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "input_tokens": {
+      "tasks": 12,
+      "pairs": 24,
+      "original": 20384.333333333332,
+      "spacing": 20404.666666666668,
+      "difference": 20.333333333333332,
+      "interval": [
+        -1517.8333333333333,
+        1559.0
+      ]
+    },
+    "cached_input_tokens": {
+      "tasks": 12,
+      "pairs": 24,
+      "original": 7840.0,
+      "spacing": 11973.333333333334,
+      "difference": 4133.333333333333,
+      "interval": [
+        400.0,
+        7840.0
+      ]
+    },
+    "output_tokens": {
+      "tasks": 12,
+      "pairs": 24,
+      "original": 128.08333333333334,
+      "spacing": 133.41666666666666,
+      "difference": 5.333333333333333,
+      "interval": [
+        5.083333333333333,
+        5.583333333333333
+      ]
+    }
+  },
+  "sessions": 48,
+  "tool_calls": 0
+}

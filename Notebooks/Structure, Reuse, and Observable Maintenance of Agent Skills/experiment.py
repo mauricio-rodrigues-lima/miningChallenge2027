@@ -359,22 +359,15 @@ def summarize(path):
 
 
 def main():
-    parser = argparse.ArgumentParser(description='Run the two Paper 3 paired maintenance protocols.')
-    parser.add_argument('protocol', choices=('controlled', 'documentary'))
-    parser.add_argument('--work', required=True, type=Path)
-    parser.add_argument('--cases', type=Path)
-    parser.add_argument('--clones', type=Path)
-    parser.add_argument('--model', default=MODEL)
-    parser.add_argument('--workers', default=2, type=int)
+    parser = argparse.ArgumentParser(description="Replay the synthetic Paper 3 fixture experiment.")
+    parser.add_argument("--work", required=True, type=Path)
+    parser.add_argument("--model", default=MODEL)
+    parser.add_argument("--workers", type=int, default=2)
     args = parser.parse_args()
     work = args.work.resolve()
-    if args.protocol == 'documentary' and (args.cases is None or args.clones is None):
-        parser.error('documentary requires --cases and --clones')
-    tasks = (controlled_tasks() if args.protocol == 'controlled'
-             else documentary_tasks(args.cases, args.clones))
-    result = run_trials(tasks, work / 'sessions', work / f'{args.protocol}-runs.jsonl',
+    result = run_trials(controlled_tasks(), work / "sessions", work / "controlled-runs.jsonl",
                         model=args.model, workers=args.workers)
-    (work / f'{args.protocol}.json').write_text(json.dumps(result, indent=2) + '\n', encoding='utf-8')
+    (work / "controlled.json").write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(result), flush=True)
 
 

@@ -1,0 +1,101 @@
+{
+  "artifact_window": {
+    "all_lineages": 323003,
+    "non_additions": 1932,
+    "additions": 321071,
+    "unmeasured_additions": 47,
+    "measured_additions": 321024,
+    "complete": 53297,
+    "short": 267727,
+    "starts_too_late": 24136,
+    "has_calendar_room": 243591,
+    "short_with_edit": 39126,
+    "short_with_deletion_before_edit": 20502,
+    "short_with_neither": 208099,
+    "incidence": {
+      "starts": 321024,
+      "horizons": {
+        "30": {
+          "edit": 0.22276391543985652,
+          "deletion": 0.11182022704932809
+        },
+        "90": {
+          "edit": 0.3425937800441646,
+          "deletion": 0.16125860614328863
+        },
+        "180": {
+          "edit": 0.4133623986963709,
+          "deletion": 0.22510141287788293
+        }
+      }
+    },
+    "rates": {
+      "placement": {
+        "eligible": 53297,
+        "edited": 20341,
+        "rate": 0.38165375161828996,
+        "repositories": 2599,
+        "components": 1594
+      },
+      "hashes": 41437,
+      "repeated_hashes": 5347,
+      "placements_with_repeat": 17207,
+      "hash_weighted_rate": 0.42930894385075413,
+      "earliest_edited": 17839,
+      "earliest_rate": 0.4305089654173806
+    }
+  },
+  "repository_window": {
+    "all_lineages": 323003,
+    "non_additions": 1932,
+    "additions": 321071,
+    "unmeasured_additions": 47,
+    "measured_additions": 321024,
+    "complete": 152923,
+    "short": 168101,
+    "starts_too_late": 24136,
+    "has_calendar_room": 143965,
+    "short_with_edit": 23696,
+    "short_with_deletion_before_edit": 14066,
+    "short_with_neither": 130339,
+    "incidence": {
+      "starts": 321024,
+      "horizons": {
+        "30": {
+          "edit": 0.19022353939562817,
+          "deletion": 0.09543296037202827
+        },
+        "90": {
+          "edit": 0.24005284864591522,
+          "deletion": 0.1150667450980531
+        },
+        "180": {
+          "edit": 0.2856643894963469,
+          "deletion": 0.15326799997806687
+        }
+      }
+    },
+    "rates": {
+      "placement": {
+        "eligible": 152923,
+        "edited": 35771,
+        "rate": 0.23391510760317283,
+        "repositories": 3736,
+        "components": 2396
+      },
+      "hashes": 73134,
+      "repeated_hashes": 12733,
+      "placements_with_repeat": 92522,
+      "hash_weighted_rate": 0.2999746217814234,
+      "earliest_edited": 22483,
+      "earliest_rate": 0.3074219925069051
+    },
+    "newly_eligible": {
+      "eligible": 99626,
+      "edited": 15430,
+      "rate": 0.15487924838897477,
+      "repositories": 1377,
+      "components": 926
+    }
+  }
+}

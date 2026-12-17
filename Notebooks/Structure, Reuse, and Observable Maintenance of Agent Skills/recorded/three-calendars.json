@@ -1,0 +1,442 @@
+{
+  "artifact": {
+    "all_lineages": 323003,
+    "non_additions": 1932,
+    "additions": 321071,
+    "unmeasured_additions": 47,
+    "measured_additions": 321024,
+    "complete": 53297,
+    "short": 267727,
+    "starts_too_late": 24136,
+    "has_calendar_room": 243591,
+    "short_with_edit": 39126,
+    "short_with_deletion_before_edit": 20502,
+    "short_with_neither": 208099,
+    "incidence": {
+      "starts": 321024,
+      "horizons": {
+        "30": {
+          "edit": 0.22276391543985652,
+          "deletion": 0.11182022704932809
+        },
+        "90": {
+          "edit": 0.3425937800441646,
+          "deletion": 0.16125860614328863
+        },
+        "180": {
+          "edit": 0.4133623986963709,
+          "deletion": 0.22510141287788293
+        }
+      }
+    },
+    "rates": {
+      "placement": {
+        "eligible": 53297,
+        "edited": 20341,
+        "rate": 0.38165375161828996,
+        "repositories": 2599,
+        "components": 1594
+      },
+      "hashes": 41437,
+      "repeated_hashes": 5347,
+      "placements_with_repeat": 17207,
+      "hash_weighted_rate": 0.42930894385075413,
+      "earliest_edited": 17839,
+      "earliest_rate": 0.4305089654173806
+    },
+    "complete_90_day_outcomes": {
+      "edit": 20341,
+      "deletion_before_edit": 8049,
+      "neither": 24907,
+      "n": 53297
+    }
+  },
+  "repository": {
+    "all_lineages": 323003,
+    "non_additions": 1932,
+    "additions": 321071,
+    "unmeasured_additions": 47,
+    "measured_additions": 321024,
+    "complete": 152923,
+    "short": 168101,
+    "starts_too_late": 24136,
+    "has_calendar_room": 143965,
+    "short_with_edit": 23696,
+    "short_with_deletion_before_edit": 14066,
+    "short_with_neither": 130339,
+    "incidence": {
+      "starts": 321024,
+      "horizons": {
+        "30": {
+          "edit": 0.19022353939562817,
+          "deletion": 0.09543296037202827
+        },
+        "90": {
+          "edit": 0.24005284864591522,
+          "deletion": 0.1150667450980531
+        },
+        "180": {
+          "edit": 0.2856643894963469,
+          "deletion": 0.15326799997806687
+        }
+      }
+    },
+    "rates": {
+      "placement": {
+        "eligible": 152923,
+        "edited": 35771,
+        "rate": 0.23391510760317283,
+        "repositories": 3736,
+        "components": 2396
+      },
+      "hashes": 73134,
+      "repeated_hashes": 12733,
+      "placements_with_repeat": 92522,
+      "hash_weighted_rate": 0.2999746217814234,
+      "earliest_edited": 22483,
+      "earliest_rate": 0.3074219925069051
+    },
+    "complete_90_day_outcomes": {
+      "edit": 35771,
+      "deletion_before_edit": 14485,
+      "neither": 102667,
+      "n": 152923
+    }
+  },
+  "fixed_cutoff": {
+    "all_lineages": 323003,
+    "non_additions": 1932,
+    "additions": 321071,
+    "unmeasured_additions": 47,
+    "measured_additions": 321024,
+    "complete": 296888,
+    "short": 24136,
+    "starts_too_late": 24136,
+    "has_calendar_room": 0,
+    "short_with_edit": 7134,
+    "short_with_deletion_before_edit": 2037,
+    "short_with_neither": 14965,
+    "incidence": {
+      "starts": 321024,
+      "horizons": {
+        "30": {
+          "edit": 0.156012106645305,
+          "deletion": 0.0777579869739489
+        },
+        "90": {
+          "edit": 0.1869712106915699,
+          "deletion": 0.08971026147521248
+        },
+        "180": {
+          "edit": 0.19682224437480064,
+          "deletion": 0.09870142240981782
+        }
+      }
+    },
+    "rates": {
+      "placement": {
+        "eligible": 296888,
+        "edited": 52333,
+        "rate": 0.1762718600953895,
+        "repositories": 9870,
+        "components": 6616
+      },
+      "hashes": 148242,
+      "repeated_hashes": 33183,
+      "placements_with_repeat": 181829,
+      "hash_weighted_rate": 0.2292148275081078,
+      "earliest_edited": 34215,
+      "earliest_rate": 0.23080503501032096
+    },
+    "complete_90_day_outcomes": {
+      "edit": 52333,
+      "deletion_before_edit": 26514,
+      "neither": 218041,
+      "n": 296888
+    }
+  },
+  "future_prediction": {
+    "repository": {
+      "train": 3822,
+      "test": 9707,
+      "test_components": 1394,
+      "cutoff": 1776345963.0,
+      "train_prevalence": 0.4576138147566719,
+      "prevalence_baseline": {
+        "brier": 0.2533903826228169,
+        "repository_brier": 0.2546068280079655,
+        "auroc": 0.5,
+        "average_precision": 0.5188008653548986
+      },
+      "logistic": {
+        "all": {
+          "lineages": 9707,
+          "components": 1394,
+          "prevalence": 0.5188008653548986,
+          "context": {
+            "component_brier": 0.2702932778955571,
+            "brier": 0.24816730110695903,
+            "repository_brier": 0.2704839902711309,
+            "auroc": 0.6064255578630691,
+            "average_precision": 0.6398669191919384
+          },
+          "structure": {
+            "component_brier": 0.2632174977647125,
+            "brier": 0.24540473028339407,
+            "repository_brier": 0.2634362414676418,
+            "auroc": 0.6060094572343948,
+            "average_precision": 0.6413911189069773
+          },
+          "difference": -0.002762570823565011,
+          "interval": [
+            -0.005566559600303475,
+            0.0006136396849805091
+          ],
+          "component_difference": {
+            "difference": -0.007075780130844663,
+            "interval": [
+              -0.00896694387120245,
+              -0.0050937455357911825
+            ]
+          }
+        },
+        "others": {
+          "lineages": 9707,
+          "components": 1394,
+          "prevalence": 0.5188008653548986,
+          "context": {
+            "component_brier": 0.2702932778955571,
+            "brier": 0.24816730110695903,
+            "repository_brier": 0.2704839902711309,
+            "auroc": 0.6064255578630691,
+            "average_precision": 0.6398669191919384
+          },
+          "structure": {
+            "component_brier": 0.2632174977647125,
+            "brier": 0.24540473028339407,
+            "repository_brier": 0.2634362414676418,
+            "auroc": 0.6060094572343948,
+            "average_precision": 0.6413911189069773
+          },
+          "difference": -0.002762570823565011,
+          "interval": [
+            -0.005566559600303475,
+            0.0006136396849805091
+          ],
+          "component_difference": {
+            "difference": -0.007075780130844663,
+            "interval": [
+              -0.00896694387120245,
+              -0.0050937455357911825
+            ]
+          }
+        }
+      },
+      "forest": {
+        "all": {
+          "lineages": 9707,
+          "components": 1394,
+          "prevalence": 0.5188008653548986,
+          "context": {
+            "component_brier": 0.25096313449964486,
+            "brier": 0.24148350557767376,
+            "repository_brier": 0.25108312151562595,
+            "auroc": 0.6228460585815951,
+            "average_precision": 0.6234309481570995
+          },
+          "structure": {
+            "component_brier": 0.25229552106770586,
+            "brier": 0.24198606545397658,
+            "repository_brier": 0.25243922474834535,
+            "auroc": 0.6225509026084766,
+            "average_precision": 0.6331747678194614
+          },
+          "difference": 0.0005025598763027524,
+          "interval": [
+            -0.0031929667226327546,
+            0.004845897534148311
+          ],
+          "component_difference": {
+            "difference": 0.0013323865680609428,
+            "interval": [
+              -0.0010401726717650806,
+              0.0035359794274394322
+            ]
+          }
+        },
+        "others": {
+          "lineages": 9707,
+          "components": 1394,
+          "prevalence": 0.5188008653548986,
+          "context": {
+            "component_brier": 0.25096313449964486,
+            "brier": 0.24148350557767376,
+            "repository_brier": 0.25108312151562595,
+            "auroc": 0.6228460585815951,
+            "average_precision": 0.6234309481570995
+          },
+          "structure": {
+            "component_brier": 0.25229552106770586,
+            "brier": 0.24198606545397658,
+            "repository_brier": 0.25243922474834535,
+            "auroc": 0.6225509026084766,
+            "average_precision": 0.6331747678194614
+          },
+          "difference": 0.0005025598763027524,
+          "interval": [
+            -0.0031929667226327546,
+            0.004845897534148311
+          ],
+          "component_difference": {
+            "difference": 0.0013323865680609428,
+            "interval": [
+              -0.0010401726717650806,
+              0.0035359794274394322
+            ]
+          }
+        }
+      }
+    },
+    "fixed_cutoff": {
+      "train": 43725,
+      "test": 16015,
+      "test_components": 2816,
+      "cutoff": 1778612661.0,
+      "train_prevalence": 0.16692967409948542,
+      "prevalence_baseline": {
+        "brier": 0.30817284375572446,
+        "repository_brier": 0.3176709377089251,
+        "auroc": 0.5,
+        "average_precision": 0.42079300655635343
+      },
+      "logistic": {
+        "all": {
+          "lineages": 16015,
+          "components": 2816,
+          "prevalence": 0.42079300655635343,
+          "context": {
+            "component_brier": 0.31471466678962773,
+            "brier": 0.2961864013192859,
+            "repository_brier": 0.31363645739670337,
+            "auroc": 0.5457346410463291,
+            "average_precision": 0.4425495619484756
+          },
+          "structure": {
+            "component_brier": 0.3033418526115511,
+            "brier": 0.28963354305650585,
+            "repository_brier": 0.3024281147748124,
+            "auroc": 0.5327136932330783,
+            "average_precision": 0.43789930545428923
+          },
+          "difference": -0.0065528582627800685,
+          "interval": [
+            -0.00884686907398763,
+            -0.004529109558002935
+          ],
+          "component_difference": {
+            "difference": -0.01137281417807659,
+            "interval": [
+              -0.013284001508367584,
+              -0.009447873565676957
+            ]
+          }
+        },
+        "others": {
+          "lineages": 16015,
+          "components": 2816,
+          "prevalence": 0.42079300655635343,
+          "context": {
+            "component_brier": 0.31471466678962773,
+            "brier": 0.2961864013192859,
+            "repository_brier": 0.31363645739670337,
+            "auroc": 0.5457346410463291,
+            "average_precision": 0.4425495619484756
+          },
+          "structure": {
+            "component_brier": 0.3033418526115511,
+            "brier": 0.28963354305650585,
+            "repository_brier": 0.3024281147748124,
+            "auroc": 0.5327136932330783,
+            "average_precision": 0.43789930545428923
+          },
+          "difference": -0.0065528582627800685,
+          "interval": [
+            -0.00884686907398763,
+            -0.004529109558002935
+          ],
+          "component_difference": {
+            "difference": -0.01137281417807659,
+            "interval": [
+              -0.013284001508367584,
+              -0.009447873565676957
+            ]
+          }
+        }
+      },
+      "forest": {
+        "all": {
+          "lineages": 16015,
+          "components": 2816,
+          "prevalence": 0.42079300655635343,
+          "context": {
+            "component_brier": 0.27411180975740757,
+            "brier": 0.2565587168622244,
+            "repository_brier": 0.2733378121690008,
+            "auroc": 0.5708567220303945,
+            "average_precision": 0.5166063445941441
+          },
+          "structure": {
+            "component_brier": 0.27248124718836847,
+            "brier": 0.2613231584468105,
+            "repository_brier": 0.27178016915254954,
+            "auroc": 0.5554056565181109,
+            "average_precision": 0.5044831767935548
+          },
+          "difference": 0.004764441584586077,
+          "interval": [
+            0.0020185444280210766,
+            0.007538765304269881
+          ],
+          "component_difference": {
+            "difference": -0.0016305625690391469,
+            "interval": [
+              -0.0035235637601614975,
+              0.0003960849062426131
+            ]
+          }
+        },
+        "others": {
+          "lineages": 16015,
+          "components": 2816,
+          "prevalence": 0.42079300655635343,
+          "context": {
+            "component_brier": 0.27411180975740757,
+            "brier": 0.2565587168622244,
+            "repository_brier": 0.2733378121690008,
+            "auroc": 0.5708567220303945,
+            "average_precision": 0.5166063445941441
+          },
+          "structure": {
+            "component_brier": 0.27248124718836847,
+            "brier": 0.2613231584468105,
+            "repository_brier": 0.27178016915254954,
+            "auroc": 0.5554056565181109,
+            "average_precision": 0.5044831767935548
+          },
+          "difference": 0.004764441584586077,
+          "interval": [
+            0.0020185444280210766,
+            0.007538765304269881
+          ],
+          "component_difference": {
+            "difference": -0.0016305625690391469,
+            "interval": [
+              -0.0035235637601614975,
+              0.0003960849062426131
+            ]
+          }
+        }
+      }
+    }
+  }
+}
