@@ -1,6 +1,6 @@
 # Do Agent Skills and Specifications Co-Evolve?
 
-Open [the executed Python notebook](Do%20Agent%20Skills%20and%20Specifications%20Co-Evolve/Paper2-replication.ipynb) alongside its scripts and manifests. Install Python 3.12, then run `python -m pip install -r requirements.txt` from the [paper folder](Do%20Agent%20Skills%20and%20Specifications%20Co-Evolve/). Use a local Jupyter Python kernel. With the default switches the notebook reads the recorded summaries, checks the reported values, and renders the figures.
+Open [the executed Python notebook](Notebooks/Do%20Agent%20Skills%20and%20Specifications%20Co-Evolve/Paper2-replication.ipynb) alongside its scripts and manifests. Install Python 3.12, then run `python -m pip install -r requirements.txt` from the [paper folder](Notebooks/Do%20Agent%20Skills%20and%20Specifications%20Co-Evolve/). Use a local Jupyter Python kernel. With the default switches the notebook reads the recorded summaries, checks the reported values, and renders the figures.
 
 ## Recompute from the sources
 
