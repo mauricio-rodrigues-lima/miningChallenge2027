@@ -1,6 +1,6 @@
 # Observed Branching of Shared Agent Skill Files
 
-Open [the executed Python notebook](Observed%20Branching%20of%20Shared%20Agent%20Skill%20Files/Paper1-replication.ipynb) alongside its scripts and manifests. Install Python 3.12, then run `python -m pip install -r requirements.txt` from the [paper folder](Observed%20Branching%20of%20Shared%20Agent%20Skill%20Files/). Use a local Jupyter Python kernel. With the default switches the notebook reads the recorded summaries, checks the reported values, and renders the figures.
+Open [the executed Python notebook](Notebooks/Observed%20Branching%20of%20Shared%20Agent%20Skill%20Files/Paper1-replication.ipynb) alongside its scripts and manifests. Install Python 3.12, then run `python -m pip install -r requirements.txt` from the [paper folder](Notebooks/Observed%20Branching%20of%20Shared%20Agent%20Skill%20Files/). Use a local Jupyter Python kernel. With the default switches the notebook reads the recorded summaries, checks the reported values, and renders the figures.
 
 ## Recompute from the sources
 
